@@ -1,3 +1,18 @@
+## [1.76.0](https://github.com/wmfs/tymly-gatherer/compare/v1.75.0...v1.76.0) (2026-12-14)
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency @wmfs/tymly to v1.333.0 ([#646](https://github.com/wmfs/tymly-gatherer/issues/646)) ([3b71b4b](https://github.com/wmfs/tymly-gatherer/commit/3b71b4b176c9fa3eafa3ad51d50f43da9ac29beb))
+* **deps-dev:** update dependency @wmfs/tymly to v1.334.0 ([#649](https://github.com/wmfs/tymly-gatherer/issues/649)) ([3db0815](https://github.com/wmfs/tymly-gatherer/commit/3db081503bf563db0c280ff846a56ccd235a712f))
+* **deps-dev:** update dependency cz-conventional-changelog to v6 ([#652](https://github.com/wmfs/tymly-gatherer/issues/652)) ([1eea316](https://github.com/wmfs/tymly-gatherer/commit/1eea316073910111e4c3c5f0f9d4080d6c99bf19))
+* **deps-dev:** update dependency semantic-release to v26 ([#653](https://github.com/wmfs/tymly-gatherer/issues/653)) ([bbc7082](https://github.com/wmfs/tymly-gatherer/commit/bbc7082679790d165f1834010a3f0b125d82e924))
+* **deps:** update [@wmfs](https://github.com/wmfs) packages ([#651](https://github.com/wmfs/tymly-gatherer/issues/651)) ([1a791eb](https://github.com/wmfs/tymly-gatherer/commit/1a791ebc3b2c254de2479d051e3d5f4a336d1dfc))
+
+### CICD Configuration Changes :construction_worker:
+
+* add tymly-ci commit check [sc-34622] ([928e3b1](https://github.com/wmfs/tymly-gatherer/commit/928e3b12c8abdcc5b123e90eb1d4df84dc0f8979))
+* use wmfs/tymly-ci@1 [sc-34622] ([#648](https://github.com/wmfs/tymly-gatherer/issues/648)) ([678e922](https://github.com/wmfs/tymly-gatherer/commit/678e9220e45cf23a823a167f636965b09bb56a5f))
+
 ## [1.75.0](https://github.com/wmfs/tymly-gatherer/compare/v1.74.0...v1.75.0) (2026-11-18)
 
 ### Build system dependencies :hammer:
