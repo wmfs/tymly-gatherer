@@ -1,3 +1,10 @@
+## [1.77.0](https://github.com/wmfs/tymly-gatherer/compare/v1.76.0...v1.77.0) (2026-12-18)
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update devdependencies (non-major) ([#654](https://github.com/wmfs/tymly-gatherer/issues/654)) ([b29ebac](https://github.com/wmfs/tymly-gatherer/commit/b29ebac33f6776c3a76d27dd7c5d57fdf0158a8e))
+* **deps:** update dependency @wmfs/cardscript-schema to v1.48.0 ([#655](https://github.com/wmfs/tymly-gatherer/issues/655)) ([7b0599d](https://github.com/wmfs/tymly-gatherer/commit/7b0599da35fdea3dfbd4c0f6ffc1e100e07875cf))
+
 ## [1.76.0](https://github.com/wmfs/tymly-gatherer/compare/v1.75.0...v1.76.0) (2026-12-14)
 
 ### Build system dependencies :hammer:
