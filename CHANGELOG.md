@@ -1,3 +1,9 @@
+## [1.78.0](https://github.com/wmfs/tymly-gatherer/compare/v1.77.0...v1.78.0) (2026-12-18)
+
+### Build system dependencies :hammer:
+
+* **deps:** update dependency glob to v14.0.9 ([#650](https://github.com/wmfs/tymly-gatherer/issues/650)) ([0f77233](https://github.com/wmfs/tymly-gatherer/commit/0f77233d7271e0501eed14b220c1c295ed80f57e))
+
 ## [1.77.0](https://github.com/wmfs/tymly-gatherer/compare/v1.76.0...v1.77.0) (2026-12-18)
 
 ### Build system dependencies :hammer:
