@@ -1,3 +1,9 @@
+## [1.79.0](https://github.com/wmfs/tymly-gatherer/compare/v1.78.0...v1.79.0) (2026-12-21)
+
+### Build system dependencies :hammer:
+
+* **deps:** update [@wmfs](https://github.com/wmfs) packages ([#656](https://github.com/wmfs/tymly-gatherer/issues/656)) ([b4faf36](https://github.com/wmfs/tymly-gatherer/commit/b4faf3684d1f1d77d281ac234bc2ed81c9e82aac))
+
 ## [1.78.0](https://github.com/wmfs/tymly-gatherer/compare/v1.77.0...v1.78.0) (2026-12-18)
 
 ### Build system dependencies :hammer:
